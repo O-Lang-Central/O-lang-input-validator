@@ -1,0 +1,17 @@
+{
+  "name": "o-lang-input-validator",
+  "version": "1.0.0",
+  "description": "Certified Input Validator Resolver for O-Lang",
+  "main": "index.js",
+  "keywords": ["o-lang", "resolver", "safety", "validator", "intent-parser"],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "peerDependencies": {
+    "@o-lang/olang": ">=1.2.0"
+  },
+  "devDependencies": {
+    "@o-lang/olang": "^1.2.12"
+  }
+}
